@@ -1,8 +1,8 @@
-冰壳葡萄 · 网页试玩版
+冰壳葡萄 · 第二版
 
-本页面为独立网页游戏。葡萄、枝叶与背景采用本项目生成的图像。游戏交互、物理效果及实时合成的音效来自本项目。未使用第三方配乐。
-
-下列开源组件已随页面打包。其版权和许可原文如下，请随副本一同保留。
+这是本项目的单页网页游戏，含项目原有的葡萄与冰晶纹理图集。果穗、底板、柔光、冰壳开裂、局部变形、碎冰与汁液由实时渲染和物理近似计算生成。短音效为本项目原创合成，网页没有配乐。
+本版使用自有 WebGL 渲染代码。物理部分沿用 cannon-es 0.20.0 的裁剪代码。保留原项目使用的 three.js 0.160.0 的署名及许可，本版没有加载完整的 three.js 运行库。
+请将下列许可随本游戏的源码及部署副本一起保留。
 
 three 0.160.0 · MIT
 
@@ -53,4 +53,3 @@ cannon-es 0.20.0 · MIT
  * OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
  * WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
  */
-
